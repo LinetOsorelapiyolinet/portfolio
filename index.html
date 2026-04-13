@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osore Linet Apiyo | Software Engineer Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+    /* Animated Gradient Background */
+    body {
+      background: linear-gradient(-45deg, #6d28d9, #4f46e5, #9333ea, #3b82f6, #facc15);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    html { scroll-behavior: smooth; }
+
+    a, button {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="text-gray-100 font-sans">
+  <!-- Sticky Header -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-black/40 backdrop-blur-md text-white py-4 shadow-md" data-aos="fade-down">
+    <div class="max-w-5xl mx-auto px-4 flex justify-between items-center flex-wrap gap-2">
+      <h1 class="text-xl md:text-2xl font-bold">Osore Linet Apiyo</h1>
+      <nav>
+        <ul class="flex flex-wrap justify-center space-x-3 md:space-x-6 text-sm md:text-base">
+          <li><a href="#about" class="hover:text-yellow-300">About</a></li>
+          <li><a href="#education" class="hover:text-yellow-300">Education</a></li>
+          <li><a href="#projects" class="hover:text-yellow-300">Projects</a></li>
+          <li><a href="#experience" class="hover:text-yellow-300">Experience</a></li>
+          <li><a href="#skills" class="hover:text-yellow-300">Skills</a></li>
+          <li><a href="#blog" class="hover:text-yellow-300">Blog</a></li>
+          <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="pt-20"></div>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-5xl mx-auto px-4 py-16 text-center">
+    <div class="flex flex-col items-center bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+      <div class="w-40 h-40 mb-6 rounded-full overflow-hidden border-4 border-yellow-300 shadow-lg" data-aos="zoom-in">
+        <img src="image/linet.jpg" alt="Profile Picture" class="w-full h-full object-cover" />
+      </div>
+      <h2 class="text-3xl font-bold text-yellow-300 mb-4">About Me</h2>
+      <p class="text-lg leading-relaxed max-w-3xl text-gray-100">
+        Motivated and detail-oriented <strong>Software Engineering graduate</strong> with strong foundations in full-stack web development (HTML, CSS, JavaScript, React, Node.js). Experienced in building real-world projects, including an <strong>AI-powered fashion styling app</strong>, an <strong>e-commerce curtain store</strong>, and a <strong>Finance Dashboard API</strong> with 5000+ lines of code. Eager to contribute to innovative software solutions while expanding expertise in AI and web technologies.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-4 justify-center" data-aos="fade-up">
+        <a href="OSORE LINET cv.docx" download class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-2 px-6 rounded-full shadow-md transition">
+          📄 Download Resume
+        </a>
+        <a href="https://github.com/LinetOsorelapiyolinet" target="_blank" class="bg-gray-800 hover:bg-gray-900 text-white font-semibold py-2 px-6 rounded-full shadow-md transition">
+          🐙 GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-right">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">🎓 Education & Certifications</h2>
+      <ul class="space-y-4 text-gray-100">
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">Frontend Developer</h3>
+          <p>Africa Agility (Sponsored) — 2026</p>
+        </li>
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">AI Course</h3>
+          <p>Moringa School (Sponsored) — March 2026 - April 2026</p>
+        </li>
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">Virtual Assistance</h3>
+          <p>ALX — 2026</p>
+        </li>
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">Certificate in Software Engineering</h3>
+          <p>Kenya Institute of Software Engineering (2024 – 2025)</p>
+        </li>
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">Certificate in HR Management</h3>
+          <p>Kiambu Institute of Science & Technology (2021 – 2024)</p>
+        </li>
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">Computer Packages</h3>
+          <p>Petanns Technical College (2024)</p>
+        </li>
+        <li class="bg-black/30 p-4 rounded-lg">
+          <h3 class="text-xl font-semibold text-yellow-300">KCSE</h3>
+          <p>Gakuuni Girls High School (2017 – 2021)</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-left">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">🚀 Featured Projects</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        
+        <!-- Finance Dashboard API -->
+        <div class="bg-black/30 p-5 rounded-2xl shadow-md hover:scale-105 transition-transform" data-aos="zoom-in">
+          <h3 class="text-xl font-semibold mb-2 text-yellow-300">💰 Finance Dashboard API</h3>
+          <p class="text-sm mb-2">
+            <a href="https://github.com/LinetOsorelapiyolinet/finance-backend" target="_blank" class="text-blue-300 hover:underline">🔗 GitHub</a> | 
+            <a href="https://finance-dashboard-ashy-six.vercel.app" target="_blank" class="text-blue-300 hover:underline">🌐 Live Demo</a>
+          </p>
+          <p class="text-gray-200 text-sm mb-2">Built full-stack finance app with 5000+ lines of code. Implemented JWT authentication and role-based access control. Created RESTful API with Express and Prisma ORM. Deployed backend on Render and frontend on Vercel.</p>
+          <div class="flex flex-wrap gap-1 mt-2">
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">React</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Node.js</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Express</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Prisma</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">JWT</span>
+          </div>
+        </div>
+
+        <!-- Fashion Stylist by Wendy -->
+        <div class="bg-black/30 p-5 rounded-2xl shadow-md hover:scale-105 transition-transform" data-aos="zoom-in" data-aos-delay="100">
+          <h3 class="text-xl font-semibold mb-2 text-yellow-300">👗 Fashion Stylist by Wendy</h3>
+          <p class="text-gray-200 text-sm mb-2">AI-powered fashion styling web app providing personalized outfit recommendations through voice and text interaction. Built full-stack app with user authentication, dashboard, orders, style requests, and shopping cart. Integrated Web Speech API for voice interaction.</p>
+          <div class="flex flex-wrap gap-1 mt-2">
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">React</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Node.js</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Express</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">MySQL</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Web Speech API</span>
+          </div>
+        </div>
+
+        <!-- Curtain Store -->
+        <div class="bg-black/30 p-5 rounded-2xl shadow-md hover:scale-105 transition-transform" data-aos="zoom-in" data-aos-delay="200">
+          <h3 class="text-xl font-semibold mb-2 text-yellow-300">🪟 Curtain Store E-Commerce</h3>
+          <p class="text-gray-200 text-sm mb-2">Custom online store for a client to sell curtains and home décor products. Fully responsive e-commerce website with product listings, cart management, checkout flow, and admin interface for product/order management.</p>
+          <div class="flex flex-wrap gap-1 mt-2">
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">React</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Node.js</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Express</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- Social Interaction Web App -->
+        <div class="bg-black/30 p-5 rounded-2xl shadow-md hover:scale-105 transition-transform" data-aos="zoom-in" data-aos-delay="300">
+          <h3 class="text-xl font-semibold mb-2 text-yellow-300">💬 Social Interaction Web App</h3>
+          <p class="text-gray-200 text-sm mb-2">Full-stack app with user authentication and real-time chat using WebSockets for live messaging.</p>
+          <div class="flex flex-wrap gap-1 mt-2">
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">React</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Node.js</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">Express</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">MySQL</span>
+            <span class="text-xs bg-purple-600 px-2 py-1 rounded">WebSockets</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-right">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">💼 Work Experience</h2>
+      
+      <div class="mb-6 bg-black/30 p-5 rounded-xl">
+        <h3 class="text-xl font-semibold text-yellow-300">Full-Stack Developer (Self-Employed)</h3>
+        <p class="text-sm text-gray-300 mb-2">Jan 2024 – Present</p>
+        <ul class="list-disc list-inside text-gray-200 space-y-1">
+          <li>Designed and developed custom web applications for clients, including e-commerce curtain store and AI-powered fashion styling app</li>
+          <li>Managed end-to-end project lifecycle: requirements gathering, frontend/backend development, deployment, and client training</li>
+          <li>Integrated voice functionality and real-time features to enhance user engagement and interactivity</li>
+        </ul>
+      </div>
+
+      <div class="bg-black/30 p-5 rounded-xl">
+        <h3 class="text-xl font-semibold text-yellow-300">HR Intern</h3>
+        <p class="text-sm text-gray-300 mb-2">Broadways Bakery Company | Sep 2023 – Dec 2023</p>
+        <ul class="list-disc list-inside text-gray-200 space-y-1">
+          <li>Automated attendance tracking system, improving efficiency by 50%</li>
+          <li>Assisted in recruitment by screening 50+ CVs for 5 open roles</li>
+          <li>Maintained employee records and payroll data with 100% accuracy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">⚡ Technical Skills</h2>
+      
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-3">Frontend</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">HTML5</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">CSS3</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">JavaScript</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">React</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Tailwind CSS</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Responsive Design</span>
+        </div>
+      </div>
+
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-3">Backend</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Node.js</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Express</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Prisma ORM</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">RESTful APIs</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">JWT Authentication</span>
+        </div>
+      </div>
+
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-3">Databases</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">SQL</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">MySQL</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">MongoDB</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">PostgreSQL</span>
+        </div>
+      </div>
+
+      <div class="mb-6">
+        <h3 class="text-xl font-semibold mb-3">Tools & Others</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Git</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">GitHub</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">API Integration</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">WebSockets</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Render</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Vercel</span>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-3">Soft Skills</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Teamwork</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Problem-Solving</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Adaptability</span>
+          <span class="bg-black/40 text-yellow-300 font-medium py-2 px-4 rounded-lg">Communication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">🏆 Achievements</h2>
+      <ul class="space-y-3 text-gray-200">
+        <li class="flex items-start gap-2">✨ Built and deployed an AI-powered full-stack fashion styling app with voice and text interaction</li>
+        <li class="flex items-start gap-2">✨ Delivered a custom e-commerce platform for a client, enabling online sales and business growth</li>
+        <li class="flex items-start gap-2">✨ Certified in sports event coordination, demonstrating leadership and teamwork</li>
+        <li class="flex items-start gap-2">✨ Built Finance Dashboard API with 5000+ lines of code implementing JWT and RBAC</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">📝 Blog</h2>
+      <p class="mb-6">I share insights on software development, coding tips, and personal experiences in tech. Check out my latest articles below:</p>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <article class="bg-black/30 p-5 rounded-xl" data-aos="fade-right">
+          <h3 class="text-xl font-semibold mb-2 text-yellow-300">🚀 My Journey into Software Engineering</h3>
+          <p class="text-gray-200 text-sm">How I transitioned from Human Resource Management to Software Engineering, and what inspired me to make the switch.</p>
+          <a href="blog1.html" class="text-yellow-300 hover:underline mt-2 inline-block">Read More →</a>
+        </article>
+
+        <article class="bg-black/30 p-5 rounded-xl" data-aos="fade-left">
+          <h3 class="text-xl font-semibold mb-2 text-yellow-300">💡 Building My First Social App</h3>
+          <p class="text-gray-200 text-sm">A behind-the-scenes look at how I developed my Social App using React, Node.js, and SQL.</p>
+          <a href="blog2.html" class="text-yellow-300 hover:underline mt-2 inline-block">Read More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-5xl mx-auto px-4 py-16">
+    <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-lg" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-yellow-300 mb-6">📫 Contact Me</h2>
+      <ul class="space-y-3 text-gray-100">
+        <li><strong>📧 Email:</strong> <a href="mailto:linetosore6@gmail.com" class="text-yellow-300 hover:underline">linetosore6@gmail.com</a></li>
+        <li><strong>📞 Phone:</strong> +254 724 806 109</li>
+        <li><strong>📍 Location:</strong> Kenya</li>
+        <li><strong>🔗 LinkedIn:</strong> <a href="https://www.linkedin.com/in/linet-sore" target="_blank" class="text-yellow-300 hover:underline">linkedin.com/in/linet-sore</a></li>
+        <li><strong>🐙 GitHub:</strong> <a href="https://github.com/LinetOsorelapiyolinet" target="_blank" class="text-yellow-300 hover:underline">github.com/LinetOsorelapiyolinet</a></li>
+      </ul>
+      
+      <!-- Languages & Interests -->
+      <div class="mt-6 pt-4 border-t border-white/20">
+        <h3 class="text-xl font-semibold text-yellow-300 mb-2">🌍 Languages & Interests</h3>
+        <p><strong>Languages:</strong> English (Fluent), Kiswahili (Native)</p>
+        <p><strong>Interests:</strong> AI Development, Open-Source Projects, Community Tech Workshops</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black/50 backdrop-blur-md text-white py-6 mt-10" data-aos="fade-up">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <p>&copy; 2026 Osore Linet Apiyo. All Rights Reserved.</p>
+      <p class="text-sm text-gray-300 mt-1">Built with 💜 using HTML, Tailwind CSS & AOS</p>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>
